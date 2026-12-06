@@ -1,0 +1,7 @@
+{
+  "appId": "com.maketodaycount.app",
+  "appName": "Make Today Count",
+  "webDir": "www",
+  "backgroundColor": "#090d1e",
+  "server": { "androidScheme": "https" }
+}
